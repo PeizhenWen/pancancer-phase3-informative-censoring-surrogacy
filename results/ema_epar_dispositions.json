@@ -1,0 +1,19 @@
+{
+  "n": 629,
+  "dispositions": {
+    "Authorised": 445,
+    "Withdrawn": 81,
+    "Application withdrawn": 66,
+    "Refused": 22,
+    "Other": 15
+  },
+  "other": {
+    "Opinion": 6,
+    "Lapsed": 5,
+    "Revoked": 2,
+    "Expired": 2
+  },
+  "conditional_approval": 33,
+  "accelerated_assessment": 13,
+  "both_pathways": 1
+}

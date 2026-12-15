@@ -1,0 +1,130 @@
+{
+  "topic_id": "study",
+  "article_folder": "",
+  "generated_utc": "2026-12-11T09:35:26Z",
+  "file_count": 15,
+  "total_bytes": 145288017,
+  "total_mb": 145.29,
+  "files": [
+    {
+      "rel_path": "primary/ctgov_phase3_neoplasms_2015plus_results.json.gz",
+      "url": "https://clinicaltrials.gov/api/v2/studies",
+      "bytes": 3668671,
+      "sha256": "aa87515e56694b8be6acc3dc88d3aa66cb9d44e691a5387c14bfef114007e6dd",
+      "verified_utc": "2026-12-11T09:35:26Z",
+      "role": "initial Primary Sampling Frame (1,599 Phase III Neoplasms >=2015 trials)"
+    },
+    {
+      "rel_path": "primary/ctgov_phase3_trials_master.tsv",
+      "url": "https://clinicaltrials.gov/api/v2/studies",
+      "bytes": 368170,
+      "sha256": "3488eaf99ffe419ce0f39cb7a475019658178e4af4f2c1a43e87e841c8609d78",
+      "verified_utc": "2026-12-11T09:35:26Z",
+      "role": "initial Master Flat Table (1,599 Phase III trials)"
+    },
+    {
+      "rel_path": "primary/ctgov_phase3_neoplasms_2015plus_full_outcomes.json.gz",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=Neoplasms&filter.advanced=AREA[Phase]PHASE3+AND+AREA[HasResults]true+AND+AREA[PrimaryCompletionDate]RANGE[2015-01-01,MAX]&fields=protocolSection.identificationModule,protocolSection.statusModule,protocolSection.sponsorCollaboratorsModule,protocolSection.conditionsModule,protocolSection.designModule,protocolSection.armsInterventionsModule,protocolSection.outcomesModule,protocolSection.descriptionModule,protocolSection.eligibilityModule,protocolSection.referencesModule,resultsSection.participantFlowModule,resultsSection.outcomeMeasuresModule,resultsSection.adverseEventsModule.eventGroups&pageSize=100&countTotal=true",
+      "bytes": 11949140,
+      "sha256": "2ac05a4121e79f48a6e6e3bad7e2fdd25f97dbeffec25976b141f85738a382a7",
+      "verified_utc": "2026-12-11T09:35:26Z",
+      "role": "Stage-1 Complete ClinicalTrials.gov v2 Phase III Neoplasms >=2015 with FULL outcomeMeasuresModule, participantFlowModule, conditions & descriptions"
+    },
+    {
+      "rel_path": "validation/openfda_drugsfda_orig_approvals_sample.json.gz",
+      "url": "https://api.fda.gov/drug/drugsfda.json",
+      "bytes": 149657,
+      "sha256": "2a26e83163e9a6415dee42b1450414bc492daf062d82bb6bbdee6bda46649116",
+      "verified_utc": "2026-12-11T09:35:26Z",
+      "role": "initial openFDA Drugs@FDA original approvals universe benchmark"
+    },
+    {
+      "rel_path": "validation/openfda_drugsfda_oncology_full.json.gz",
+      "url": "https://api.fda.gov/drug/drugsfda.json",
+      "bytes": 434576,
+      "sha256": "baa5fd73a0ae7ec146f455578ddb8dc23895cee3b6d9ce811d001fd498ed0400",
+      "verified_utc": "2026-12-11T09:35:26Z",
+      "role": "Stage-1 Comprehensive openFDA Drugs@FDA oncology NDA/BLA approvals linked to EMA/ESMO/CT.gov agents"
+    },
+    {
+      "rel_path": "validation/ema_epar_medicines_report.xlsx",
+      "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+      "bytes": 907892,
+      "sha256": "9ab2d755da3f181e37e1fae26d575d748d4c5452513f987e401a10218b19e866",
+      "verified_utc": "2026-12-11T09:35:26Z",
+      "role": "Stage-1 Official EU EMA EPAR Public Medicines Report (Excel)"
+    },
+    {
+      "rel_path": "validation/ema_epar_medicines_report.json.gz",
+      "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+      "bytes": 677491,
+      "sha256": "cbf3cf78976d5f9f52464884f7175dbf87217d9316c686afaa405d44e097f2b6",
+      "verified_utc": "2026-12-11T09:35:26Z",
+      "role": "Stage-1 Official EU EMA EPAR Public Medicines Report (JSON)"
+    },
+    {
+      "rel_path": "validation/ema_epar_post_auth_report.json.gz",
+      "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-post_authorisation_json-report_en.json",
+      "bytes": 15052,
+      "sha256": "1d05683bbde80bd3222dc4e44042f114d84519a7c1d1a6979d76b5c5b7bfcec8",
+      "verified_utc": "2026-12-11T09:35:26Z",
+      "role": "Stage-1 Official EU EMA Post-Authorisation Variations Report (JSON)"
+    },
+    {
+      "rel_path": "validation/esmo_mcbs_scorecards_official.json",
+      "url": "https://dam.esmo.org/raw/upload/v1796894251/untitled_content_item_66b19ca.json",
+      "bytes": 1310971,
+      "sha256": "335c266db4d10d4c6661a0c1713f9f08fc65874d08915f7e10146644291c5230",
+      "verified_utc": "2026-12-11T09:35:26Z",
+      "role": "Stage-1 Official ESMO-MCBS v1.1/v2.0 Complete Solid-Tumour Scorecards JSON (556 scorecards)"
+    },
+    {
+      "rel_path": "validation/esmo_mcbs_scorecards_portal.html",
+      "url": "https://www.esmo.org/guidelines/esmo-mcbs/esmo-mcbs-for-solid-tumours/esmo-mcbs-scorecards",
+      "bytes": 65618,
+      "sha256": "72fbf239c50e00b23ed8a7c732108ab830e7c7ca8067950f0fcb8990d9e3fe6c",
+      "verified_utc": "2026-12-11T09:35:26Z",
+      "role": "initial ESMO-MCBS portal snapshot"
+    },
+    {
+      "rel_path": "validation/braun_2020_checkmate025_true_ipd.xlsx",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-020-0839-y/MediaObjects/41591_2020_839_MOESM2_ESM.xlsx",
+      "bytes": 125569016,
+      "sha256": "a1f8683676d416b255291dcaa007aa0fa48c736c23e6a7a566664ba528bf205b",
+      "verified_utc": "2026-12-11T09:35:26Z",
+      "role": "True-IPD Benchmark 1: CheckMate 009/010/025 open patient-level PFS & OS (N=1,006; CM-025 RCT N=803)"
+    },
+    {
+      "rel_path": "validation/immotion150_true_ipd_clinical.tsv",
+      "url": "https://www.cbioportal.org/api/studies/rcc_iatlas_immotion150_2018/clinical-data",
+      "bytes": 39326,
+      "sha256": "078dce1aeb4c815398f004c294abf7f4473ddd36a0174fe555ecbdbee5e0f620",
+      "verified_utc": "2026-12-11T09:35:26Z",
+      "role": "initial IMmotion150 sample-level clinical metadata"
+    },
+    {
+      "rel_path": "validation/immotion150_true_ipd_merged.tsv",
+      "url": "https://www.cbioportal.org/api/studies/rcc_iatlas_immotion150_2018/clinical-data",
+      "bytes": 55482,
+      "sha256": "39d0b3d8d9dfdfc14fce2fb106baf94ed14770a647a3bb935266466402fdd259",
+      "verified_utc": "2026-12-11T09:35:26Z",
+      "role": "True-IPD Benchmark 2: IMmotion150 merged PATIENT+SAMPLE randomized PFS IPD (N=263)"
+    },
+    {
+      "rel_path": "validation/intergroup0035_colon_true_ipd.tsv",
+      "url": "R survival::colon (Moertel et al., NEJM 1990 / Ann Intern Med 1995)",
+      "bytes": 76080,
+      "sha256": "653aa226d9ab46be9f5b2f173707bc34af01237a03e2a213054dc6d3cf6c8305",
+      "verified_utc": "2026-12-11T09:35:26Z",
+      "role": "True-IPD Benchmark 3: Intergroup 0035 Phase III Colon Cancer RCT RFS & OS IPD (N=929)"
+    },
+    {
+      "rel_path": "validation/EMA_EPAR_AND_DIGITIZATION_NOTES.md",
+      "url": "https://www.ema.europa.eu/en/medicines/download-medicine-data",
+      "bytes": 875,
+      "sha256": "2a377fae71949bfd8b716751f42c5dd9d3599def81ed75a65eeaf5f3ae51c8a1",
+      "verified_utc": "2026-12-11T09:35:26Z",
+      "role": "initial EMA & digitization notes"
+    }
+  ]
+}

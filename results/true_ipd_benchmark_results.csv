@@ -1,0 +1,6 @@
+Cohort_Endpoint,N_Exp,N_Ctrl,True_HR,Rec_HR,HR_Rel_Err_Pct,True_dRMST_mo,Rec_dRMST_mo,True_RevKM_HRcensor,Rec_RevKM_HRcensor,Early_NonAdmin_Cens_Exp_Pct,Early_NonAdmin_Cens_Ctrl_Pct,MI_True_HR_lam1p5,MI_True_HR_lam2p0,MI_True_HR_lam3p0,MI_Rec_HR_lam2p0,Lambda_Star_Cap100,Lambda_Star_Cap50
+CheckMate 025 (PFS),406,397,0.841,0.847,0.77,3.08,3.0,0.684,0.65,10.1,12.8,0.863,0.879,0.896,0.876,1.454,2.197
+CheckMate 025 (OS),406,397,0.75,0.748,0.24,5.67,5.7,1.176,0.854,4.4,5.0,0.763,0.772,0.779,0.777,>3.0,>3.0
+IMmotion150 (PFS: Atezo+Bev),88,89,0.874,0.869,0.48,1.72,1.72,0.524,0.53,22.7,32.6,0.913,0.936,0.975,0.939,NS_Base,NS_Base
+Intergroup 0035 Colon (RFS),304,315,0.599,0.597,0.37,15.6,15.09,0.844,0.844,34.9,28.3,0.631,0.644,0.667,0.652,>3.0,>3.0
+Intergroup 0035 Colon (OS),304,315,0.689,0.689,0.0,9.86,9.76,0.884,0.935,33.2,28.9,0.727,0.743,0.782,0.752,>3.0,>3.0
